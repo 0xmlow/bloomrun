@@ -1,10 +1,23 @@
 # BLOOM RUN, NYC Taxi Edition
 
-A playable NEW YORKERS game by **MLow**. Drive the art taxi from SoHo to Brooklyn
-in eight levels. Every New Yorker who sees the rooftop sign is an impression.
+A playable NEW YORKERS game by **MLow**. Drive the art taxi through all five boroughs
+in sixteen levels. Every New Yorker who sees the rooftop sign is an impression.
 Collect the seven Blossoms, trigger Bloom Mode, take over Times Square.
 
 Also playable at **https://n3wyorkers.com/bloomrun**.
+
+## Version 3 (2026-09-29)
+
+- Sixteen levels through all five boroughs, adding DUMBO, Williamsburg, Coney Island,
+  Astoria, Flushing, the Bronx at 161st Street, Arthur Avenue and St. George, plus a
+  secret level. Rain and snow, the 7 train's el, gulls, food trucks and a ferry clock.
+- The 112 NEW YORKERS census stickers stand on the curb of the block nearest where they
+  live; pass close to count them into Your Census. One relic per level from the NEW
+  YORKERS object expansion, low poly street props on the sidewalks, and the Open Eye
+  Flower power up.
+- Three stars per level (clear, score, a level challenge), a garage of seven wraps, a
+  daily route everyone drives with the same traffic, a saveable share card, honk, and ten
+  hidden sightings.
 
 ## Version 2 (2026-09-29)
 
