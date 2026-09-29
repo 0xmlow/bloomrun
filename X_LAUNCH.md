@@ -11,7 +11,7 @@ play does more than any card.
 
 **Record it (Mac):**
 1. Open `https://bloomrun.mlow.xyz/MLOW_Bloom_Run_NFT.html` full screen.
-2. `Cmd + Shift + 5` → select a tight rectangle around the play area → Record.
+2. `Cmd + Shift + 5`, select a tight rectangle around the play area, then Record.
 3. Play a clean 8 to 12 seconds: collect a few fLOWers, trigger Bloom Mode once.
 4. Stop. You get a `.mov` on the desktop.
 
@@ -25,7 +25,7 @@ play does more than any card.
 straight to the playable:
 
 > drive the art taxi up manhattan. collect fLOWers, hit bloom mode, take times
-> square. playable nft, runs in your browser ↓
+> square. playable nft, runs in your browser:
 > https://bloomrun.mlow.xyz/
 
 (Tip: a link plus native video shows the video, not the link card. That is what

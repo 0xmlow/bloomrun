@@ -8,35 +8,35 @@ it runs inside OpenSea's sandboxed iframe with no changes. OpenSea reads the
 
 You have two routes. Pick one.
 
-## Route A — No-code, recommended (Manifold Studio)
+## Route A: no-code, recommended (Manifold Studio)
 
 Manifold pins your file to IPFS and wires up `animation_url` for you, and you mint
 on your own contract (not a shared one), which is what serious collectors expect.
 
 1. Go to **studio.manifold.xyz**, connect the wallet you want to mint from.
-2. **Create a contract** (ERC-721) once. Name it (e.g. "MLow — Evolution of fLOWers").
-3. **Create New** → upload **`MLOW_Bloom_Run_NFT.html`** as the artwork.
+2. **Create a contract** (ERC-721) once. Name it (e.g. "NEW YORKERS by MLow").
+3. **Create New**, then upload **`MLOW_Bloom_Run_NFT.html`** as the artwork.
    - Set the **preview image** to `bloomrun_poster_16x9.png` (this is what shows
      in feeds/thumbnails; the HTML is what plays on the item page).
-   - Title: `BLOOM RUN — NYC Taxi Edition`
+   - Title: `BLOOM RUN, NYC Taxi Edition`
    - Description + traits: copy from `metadata.json` in this repo.
    - External link: `https://bloomrun.mlow.xyz/`
 4. Mint. Manifold pins the HTML + image to IPFS and builds the metadata.
-5. The token appears on OpenSea automatically. Open the item page → it plays.
+5. The token appears on OpenSea automatically. Open the item page and it plays.
 
-## Route B — Manual control (pin it yourself)
+## Route B: manual control (pin it yourself)
 
 Use this if you want to own the IPFS pins and metadata directly.
 
 1. **Pin the two assets** to IPFS (Pinata.cloud or NFT.Storage, both free):
-   - `MLOW_Bloom_Run_NFT.html`  → note its CID
-   - `bloomrun_poster_16x9.png` → note its CID
+   - `MLOW_Bloom_Run_NFT.html`: note its CID
+   - `bloomrun_poster_16x9.png`: note its CID
 2. Edit **`metadata.json`** (in this repo): replace
    - `REPLACE_WITH_GAME_CID`   with the HTML's CID
    - `REPLACE_WITH_POSTER_CID` with the poster's CID
-3. **Pin `metadata.json`** to IPFS → note its CID. This is your `tokenURI`.
+3. **Pin `metadata.json`** to IPFS and note its CID. This is your `tokenURI`.
 4. Mint on a contract that returns `ipfs://<metadata-CID>` for the token:
-   - Easiest: **thirdweb.com/dashboard** → deploy an NFT Collection contract →
+   - Easiest: **thirdweb.com/dashboard**: deploy an NFT Collection contract, then
      mint with the metadata CID, or
    - Your own deployed ERC-721 with `tokenURI` set to the metadata CID.
 5. OpenSea will fetch the metadata and render the playable on the item page.

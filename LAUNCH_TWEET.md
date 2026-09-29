@@ -1,4 +1,4 @@
-# BLOOM RUN — launch thread (copy/paste)
+# BLOOM RUN launch thread (copy/paste)
 
 Attach the gameplay clip to post 1. Add the mint link to post 3 after you mint.
 Tweet from @degens.
@@ -11,7 +11,7 @@ drive the art taxi up manhattan.
 
 every face that sees the rooftop sign is an impression. collect fLOWers, hit bloom mode, take times square.
 
-playable nft. runs in your browser ↓
+playable nft. runs in your browser:
 https://bloomrun.mlow.xyz/
 ```
 
@@ -46,14 +46,14 @@ https://bloomrun.mlow.xyz/
 ```
 i turned my art into a taxi and put it on the streets of a game. every pedestrian who looks up is an impression.
 
-play it ↓
+play it:
 https://bloomrun.mlow.xyz/
 ```
 
 ```
 collect fLOWers. fill the meter. bloom the whole avenue.
 
-a playable nft you drive, not just stare at ↓
+a playable nft you drive, not just stare at:
 https://bloomrun.mlow.xyz/
 ```
 
@@ -64,7 +64,7 @@ BLOOM RUN, a playable nft.
 
 drive the art taxi up manhattan, collect fLOWers, trigger bloom mode, take times square. one self-contained file, runs in your browser and on chain.
 
-play ↓  collect soon.
+play now, collect soon.
 https://bloomrun.mlow.xyz/
 ```
 
