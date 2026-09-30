@@ -6,6 +6,19 @@ Collect the seven Blossoms, trigger Bloom Mode, take over Times Square.
 
 Also playable at **https://n3wyorkers.com/bloomrun**.
 
+## Version 6 (2026-09-30)
+
+- Sound, made in the browser so the file still makes no requests: an engine that follows your
+  speed, Blossoms that climb a scale as you chain them, and a sound for every close call, count,
+  relic, fare, green wave, crash and clear. Mute with M or the SND button.
+- The census New Yorkers are their paintings now: round portrait tokens with a gold bezel on the
+  curb, the whole painting on the count card and in Your Census, wheatpasted prints on the walls.
+- A drawn street: shaded cars with glass and lamps, hydrants, mailboxes, litter baskets, Citi
+  Bikes, benches, zebra crosswalks, asphalt, curbs, building shade, pedestrians seen from above,
+  and a vignette and sky grade per level.
+- Hit stop on crashes, slow motion on close calls, a rolling score, and a new move: Thread the
+  needle, a close call on one side then the other.
+
 ## Version 4 (2026-09-29)
 
 - Eight lives and a calmer street; traffic lights with cross traffic and a brake; close calls and
@@ -19,7 +32,7 @@ Also playable at **https://n3wyorkers.com/bloomrun**.
 - Sixteen levels through all five boroughs, adding DUMBO, Williamsburg, Coney Island,
   Astoria, Flushing, the Bronx at 161st Street, Arthur Avenue and St. George, plus a
   secret level. Rain and snow, the 7 train's el, gulls, food trucks and a ferry clock.
-- The 112 NEW YORKERS census stickers stand on the curb of the block nearest where they
+- The 112 census New Yorkers (stickers in v3 to v5, their paintings from v6) stand on the curb of the block nearest where they
   live; pass close to count them into Your Census. One relic per level from the NEW
   YORKERS object expansion, low poly street props on the sidewalks, and the Open Eye
   Flower power up.
