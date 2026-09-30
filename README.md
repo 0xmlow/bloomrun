@@ -1,10 +1,18 @@
 # BLOOM RUN, NYC Taxi Edition
 
 A playable NEW YORKERS game by **MLow**. Drive the art taxi through all five boroughs
-in sixteen levels. Every New Yorker who sees the rooftop sign is an impression.
+in twenty levels. Every New Yorker who sees the rooftop sign is an impression.
 Collect the seven Blossoms, trigger Bloom Mode, take over Times Square.
 
 Also playable at **https://n3wyorkers.com/bloomrun**.
+
+## Version 4 (2026-09-29)
+
+- Eight lives and a calmer street; traffic lights with cross traffic and a brake; close calls and
+  green waves; twenty levels (Wall Street, Lower East Side, Jackson Heights, Rockaway Beach added).
+- Challenge a friend: every run is seeded and the link replays the same traffic with your score
+  as the target. Missions, a driver rank, a bank of fares for upgrades, a daily streak.
+- On a wide screen the game plays inside an arcade cabinet in a NEW YORKERS arcade.
 
 ## Version 3 (2026-09-29)
 

@@ -1,6 +1,6 @@
 {
   "name": "BLOOM RUN, NYC Taxi Edition",
-  "description": "A playable NEW YORKERS game by MLow. Drive the art taxi through all five boroughs in sixteen levels. Every New Yorker who sees the rooftop sign is an impression. Count the census New Yorkers on every block, find the relics, collect the seven Blossoms and make the last ferry. Runs from a single self contained file, playable right on the item page.",
+  "description": "A playable NEW YORKERS game by MLow. Drive the art taxi through all five boroughs in twenty levels, beat the red lights, count the census New Yorkers, find the relics, and challenge a friend on the same traffic. On a wide screen it plays inside an arcade cabinet. Runs from a single self contained file, playable right on the item page.",
   "image": "ipfs://REPLACE_WITH_POSTER_CID/bloomrun_poster_16x9.png",
   "animation_url": "ipfs://REPLACE_WITH_GAME_CID/MLOW_Bloom_Run_NFT.html",
   "external_url": "https://bloomrun.mlow.xyz/",
@@ -24,7 +24,7 @@
     },
     {
       "trait_type": "Levels",
-      "value": "16 plus a secret level and endless"
+      "value": "20 plus a secret level and endless"
     },
     {
       "trait_type": "Controls",
@@ -36,7 +36,7 @@
     },
     {
       "trait_type": "Version",
-      "value": "3"
+      "value": "4"
     }
   ]
 }
